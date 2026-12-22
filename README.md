@@ -170,7 +170,7 @@ Every voter remains free to make their own electoral decision.
 
 The algorithm is not a guarantee of any particular election result. Its effectiveness depends on how many voters participate, how accurate the input data is, and how political support is distributed across constituencies.
 
-The implementation and its technical explanation can be found in [FPtP_BUGfix.html](https://fbv81bp.github.io/fptp_bug_fix/FPtP_BUGfix.html).
+The implementation and its technical explanation can be found in [FPtP_BUGfix.html](https://fbv81bp.github.io/FPtP_BUG_fix/FPtP_BUG_fix.html).
 
 ## 5. A new problem: how do we agree on the algorithm itself?
 
