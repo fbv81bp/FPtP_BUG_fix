@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 550" font-family="Arial,sans-serif">
+<rect width="760" height="550" fill="white"/>
+<rect x="70" y="18" width="18" height="18" fill="#64748b"/>
+<text x="139" y="32" text-anchor="middle" font-size="15" fill="#17202a">Party A: 40%</text>
+<rect x="240" y="18" width="18" height="18" fill="#4388d6"/>
+<text x="309" y="32" text-anchor="middle" font-size="15" fill="#17202a">Party B: 30%</text>
+<rect x="410" y="18" width="18" height="18" fill="#e0a12b"/>
+<text x="479" y="32" text-anchor="middle" font-size="15" fill="#17202a">Party C: 20%</text>
+<rect x="580" y="18" width="18" height="18" fill="#9a65bd"/>
+<text x="649" y="32" text-anchor="middle" font-size="15" fill="#17202a">Party D: 10%</text>
+<text x="190" y="70" text-anchor="middle" font-size="19" fill="#17202a">Without coordination</text>
+<rect x="40" y="90" width="120" height="300" fill="#64748b"/>
+<rect x="160" y="90" width="90" height="300" fill="#4388d6"/>
+<rect x="250" y="90" width="60" height="300" fill="#e0a12b"/>
+<rect x="310" y="90" width="30" height="300" fill="#9a65bd"/>
+<path d="M40 90h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 105h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 120h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 135h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 150h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 165h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 180h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 195h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 210h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 225h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 240h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 255h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 270h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 285h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 300h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 315h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 330h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 345h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 360h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 375h300" stroke="#17202a" stroke-width="1"/>
+<path d="M40 390h300" stroke="#17202a" stroke-width="1"/>
+<rect x="40" y="90" width="300" height="300" fill="none" stroke="#17202a" stroke-width="2"/>
+<rect x="40" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="55" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="70" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="85" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="100" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="115" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="130" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="145" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="160" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="175" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="190" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="205" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="220" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="235" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="250" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="265" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="280" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="295" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="310" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="325" y="420" width="13" height="16" fill="#64748b"/>
+<text x="190" y="411" text-anchor="middle" font-size="15" fill="#17202a">A: 20 | B: 0 | C: 0 | D: 0</text>
+<text x="570" y="70" text-anchor="middle" font-size="19" fill="#17202a">With coordination (example)</text>
+<rect x="420" y="90" width="30" height="300" fill="#64748b"/>
+<rect x="450" y="90" width="135" height="300" fill="#4388d6"/>
+<rect x="585" y="90" width="90" height="300" fill="#e0a12b"/>
+<rect x="675" y="90" width="45" height="300" fill="#9a65bd"/>
+<path d="M420 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M435 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M450 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M465 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M480 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M495 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M510 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M525 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M540 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M555 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M570 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M585 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M600 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M615 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M630 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M645 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M660 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M675 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M690 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M705 90v300" stroke="#17202a" stroke-width="1"/>
+<path d="M720 90v300" stroke="#17202a" stroke-width="1"/>
+<rect x="420" y="90" width="300" height="300" fill="none" stroke="#17202a" stroke-width="2"/>
+<rect x="420" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="435" y="420" width="13" height="16" fill="#64748b"/>
+<rect x="450" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="465" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="480" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="495" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="510" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="525" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="540" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="555" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="570" y="420" width="13" height="16" fill="#4388d6"/>
+<rect x="585" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="600" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="615" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="630" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="645" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="660" y="420" width="13" height="16" fill="#e0a12b"/>
+<rect x="675" y="420" width="13" height="16" fill="#9a65bd"/>
+<rect x="690" y="420" width="13" height="16" fill="#9a65bd"/>
+<rect x="705" y="420" width="13" height="16" fill="#9a65bd"/>
+<text x="570" y="411" text-anchor="middle" font-size="15" fill="#17202a">A: 2 | B: 9 | C: 6 | D: 3</text>
+<text x="380" y="466" text-anchor="middle" font-size="16" fill="#17202a">Left: original voter preferences. Right: illustrative seat allocation.</text>
+<text x="380" y="490" text-anchor="middle" font-size="15" fill="#17202a">A wins 2 seats where coordination fails (example, not a prediction).</text>
+<text x="380" y="513" text-anchor="middle" font-size="15" fill="#17202a">The other 18 seats are shared in the ratio 3:2:1 (B:C:D).</text>
+<text x="380" y="536" text-anchor="middle" font-size="14" fill="#17202a">Rotated lines are a visual analogy; actual constituency boundaries do not change.</text>
+</svg>
