@@ -366,6 +366,7 @@ Their mathematical, economic and practical limitations require further research.
 - [fptp_illustration.svg](fptp_illustration.svg) — Illustration of the coordination mechanism.
 - [fptp_coordination.svg](fptp_coordination.svg) — Illustration of electoral coordination.
 - [LICENSE](LICENSE) — Metastable Standardization License, v0.1, Discussion Draft.
+- [Traditional_Tactical_Voting_vs_CTV.pdf](Traditional_Tactical_Voting_vs_CTV.pdf) — Novelty search and comparison with older methods.
 
 ---
 
